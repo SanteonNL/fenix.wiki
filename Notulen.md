@@ -9,6 +9,7 @@
 - @Tommy query cohort in group of in search fhirpath?
 - Naar achteren verplaatsen security toevoegen
 
+connections_config.yaml
 ```yaml 
 connections:
   - name: HIX
@@ -29,7 +30,7 @@ connections:
       directory: path/to/csv/files
 ```
 
-
+endpoints_config.yaml
 ```yaml
 endpoints:
   - url: Encounter
