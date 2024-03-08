@@ -7,9 +7,69 @@
 
 - Als gebruiker wil ik een query replace en find kunnen doen
 - @Tommy query cohort in group of in search fhirpath?
-- 
+- Naar achteren verplaatsen security toevoegen
 
-Naar achteren verplaatsenSecurity toevoegen, 
+```yaml 
+connections:
+  - name: HIX
+    type: database
+    details:
+      type: "mysql"
+      username: user1
+      password: pass1
+      repository:
+        type: github
+        url: https://github.com/SanteonNL/hix-queries/tree/main"
+        username: user1
+        password: pass1
+      pass_through_query_parameters: true  
+  - name: Flat files
+    type: csv
+    details:
+      directory: path/to/csv/files
+```
+
+
+```yaml
+endpoints:
+  - url: Encounter
+    elements: 
+      - name: "Encounter"
+        query_connection_source: file in repository
+        connection_name: HIX
+        file_in_repository: FHIR/Encounter-afspraak.sql
+        find_and_replace:
+          - text_to_replace: "patient_id"
+            replace_with: "patient_id"
+            in: query
+          - text_to_replace: "encounter_id"
+            replace_with: "encounter_id"
+            in: response
+        pass_through_query_parameters: 
+          - key: subject
+            fieldname: afspr.patientnr
+            text_to_replace: /*where-clause 1*/  
+          - key: period.start
+            fieldname: afspr.STARTDATUM
+            text_to_replace: /*where-clause 2*/    
+  - url: Observation?code=dtnt
+    elements: 
+        - name: "Observation"
+          query_connection_source: file in repository
+          connection_name: HIX
+          file_in_repository: FHIR/Observation-hix-metingen-dtnt.sql
+    query_parameters:
+      - key: code
+        value: dtnt
+        description: Door to needle time
+  - query_test_parameters:
+      - key: subject
+        value: 12345
+        description: Patient number
+      - key: period.start
+        value: 2021-01-01
+        description: Start date     
+```
 
 
 
