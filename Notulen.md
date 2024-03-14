@@ -14,6 +14,7 @@ Ontwikkelkant:
 - unit testing standaard meenemen, waar nodig
 - gebruikers-acceptatie test van een nieuwe versie van de applicatie (beta-release)
 - geen .csv's meer
+- applicatie blijft niet hangen, als er iets fout gaat, dan gaat het fout. 
 
 
 
