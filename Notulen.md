@@ -1,3 +1,33 @@
+# 2024-03-14
+
+FHIR API (low code FHIR Facade) waarmee je data van een patiënt/cohort kan opvragen (gepseudonimiseerd/geanonimiseerd) en valideren, dit resulteert in bulk export bestand in FHIR format.
+
+**Componenten:**
+
+ZKH kant: weinig impact, betekent: 
+- zo min mogelijk specialiseerde expertise nodig in het ZKH (zo min mogelijk SQL/BI capaciteit)
+- geen grote infrastructurele vereisten
+
+Wat bieden we aan: 
+Docker/container image beschikbaar stellen, deze wordt in het ZKH gestart.
+
+**Docker/container image**
+inhoud:
+* Front-end van de applicatie
+* FHIR endpoints (de applicatie biedt een aantal endpoints aan en het ZKH configureert de endpoints die worden gebruikt)
+* Administratie/configuratie endpoints (Connections & Users)
+* Request - FHIR BULK QUERY vuur je af op de geconfigureerde endpoints (per DSD 1 bulk query) - Distributie hiervan (eerste versie opnemen in FENIX, ervan uitgaande distributie anders moet worden ingericht) dat en wat wordt wel/niet ondersteund? 
+Zelf kunnen beheren of je antwoord gaat geven op een request. Ook mogelijkheid om een request handmatig te kunnen draaien. Melding als een endpoint niet bestaat/beschikbaar. 
+* FHIR BULK QUERY (waar staan deze / versiebeheer?)
+* Logging 
+* User beheer (autorisatie / authenticatie - wie mag wat doen) Users autoriseren voor specifieke requests. 
+* Lokaal / TEST / PROD - verschillende inrichtingen van de docker image. 
+* Release management
+eerste idee: docker image versies? gebruiken voor onze releases
+Waarmee je in de applicatie zelf kan aangeven met welke release je wilt gaan werken (nice to have) 
+
+
+
 
 
 # 2024-03-07
@@ -5,7 +35,7 @@
 - incrementeel bronspecifiek, questmanager vs hix, epic, op patientniveau 
 
 
-- Als gebruiker wil ik een query replace en find kunnen doen
+- Als gebruiker wil ik een query replace en find kunnen do
 - @Tommy query cohort in group of in search fhirpath?
 - Naar achteren verplaatsen security toevoegen
 
