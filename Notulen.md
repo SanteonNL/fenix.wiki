@@ -18,11 +18,11 @@ inhoud:
 * Administratie/configuratie endpoints (Connections & Users)
 * Request - FHIR BULK QUERY vuur je af op de geconfigureerde endpoints (per DSD 1 bulk query) - Distributie hiervan (eerste versie opnemen in FENIX, ervan uitgaande distributie anders moet worden ingericht) dat en wat wordt wel/niet ondersteund? 
 Zelf kunnen beheren of je antwoord gaat geven op een request. Ook mogelijkheid om een request handmatig te kunnen draaien. Melding als een endpoint niet bestaat/beschikbaar. 
-* FHIR BULK QUERY (waar staan deze / versiebeheer?)
+* FHIR BULK QUERY (waar staan deze / versiebeheer?) Elements gebruiken voor dataminimalisatie. 
 * Logging 
-* User beheer (autorisatie / authenticatie - wie mag wat doen) Users autoriseren voor specifieke requests. 
+* User beheer (autorisatie / authenticatie - wie mag wat doen) Users autoriseren voor specifieke requests. Anonimisatie wel/niet meegeven in security. 
 * Lokaal / TEST / PROD - verschillende inrichtingen van de docker image. 
-* Release management
+* Release management + notes
 eerste idee: docker image versies? gebruiken voor onze releases
 Waarmee je in de applicatie zelf kan aangeven met welke release je wilt gaan werken (nice to have) 
 
@@ -239,32 +239,32 @@ o	Call afvuren richting ziekenhuis
 o	Antwoord op de call vanuit het ziekenhuis
 
 # 06-02-2024 Requirements vanuit de FHIR Brainstormsessie
-* Push vs Pull | van Push naar Pull FHIR API
-* Federatief
-* Durf te kiezen
-* Nictiz? Hoe omgaan met ZIBS/SIM à FHIR
-* Common data model vs Kwaliteit
-* Betere uniforme registratie m.b.v. leverancier
-* Leverancier = middel
-* Efficiëntie in oplossing, 1 plek logica
-* Datasetgenerator liefst als module in bron
-* 100% FHIR of het past FHIR of FHIR uitbreiden
-* AI gebruiken voor ongestructuurde data onsluiting of voor afleidingen
-* Minimale inspanning voor (nieuwe) extracties
-* Releases op elkaar afstemmenà van bron
-* Releases op elkaar afstemmenà van extractietool
-* Lokaal ook makkelijk beschikbaar ongeanonimiseerd
-* Changes duidelijk vindbaar
-* Eenduidige standaard
-* Invulling FHIR profiel vrijheid per ziekenhuis
-* Inhoudelijk moeten ook landelijke afspraken worden gemaakt
-* Om gaan met andere databronnen
-* Inkoop vs open source
-* Privacy / Juridische schaalbaar
-* Voldoen aan wetgeving
-* Gebruikersvriendelijk
-* Hergebruik / zo efficiënt mogelijk
-*  
+* Push vs Pull | van Push naar Pull FHIR API _(14-3 check!)_
+* Federatief _(14-3 buiten scope van MVP, evt. binnen scope van Plugin deeltraject, parkeren in afwachting van vantage6)_
+* Durf te kiezen _(14-3 check!)_
+* Nictiz? Hoe omgaan met ZIBS/SIM on FHIR _(14-3 hebben we een eigen SIM package nodig? Nu nog wel, voor in het achterhoofd)
+* Common data model vs Kwaliteit _(14-3 we starten nu met ons common data model, wel mogelijkheid om met extra mapping datakwaliteit te verhogen)_
+* Betere uniforme registratie m.b.v. leverancier _(14-3 buiten scope van MVP)_
+* Leverancier = middel _(14-3 FENIX is een tussenoplossing, omdat het middel onvoldoende faciliteert)_
+* Efficiëntie in oplossing, 1 plek logica _(14-3 check!)_
+* Datasetgenerator liefst als module in bron _(14-3 buiten scope van MVP)_
+* 100% FHIR of het past FHIR of FHIR uitbreiden _(14-3 check!)_
+* AI gebruiken voor ongestructuurde data onsluiting of voor afleidingen _(14-3 buiten scope van MVP, evt. binnen scope van Plugin deeltraject, parkeren in afwachting van vantage6)_
+* Minimale inspanning voor (nieuwe) extracties _(14-3 check!)_
+* Releases op elkaar afstemmen van bron _(14-3 check?)_
+* Releases op elkaar afstemmen van extractietool _(14-3 check?)_
+* Lokaal ook makkelijk beschikbaar ongeanonimiseerd _(14-3 check!)_
+* Changes duidelijk vindbaar _(14-3 check!)_
+* Eenduidige standaard _(14-3 check!)_
+* Invulling FHIR profiel vrijheid per ziekenhuis _(14-3 check, endpoints zelf te modelleren!)_
+* Inhoudelijk moeten ook landelijke afspraken worden gemaakt _(14-3 scope Nicitz/Cumuluz)_
+* Om gaan met andere databronnen _(14-3 check!)_
+* Inkoop vs open source _(14-3 MVP nu open source)_
+* Privacy / Juridische schaalbaar _(14-3 bronhouder verantwoordelijk voor bescherming van data)_
+* Voldoen aan wetgeving  _(14-3 bronhouder verantwoordelijk voor bescherming van data)_
+* Gebruikersvriendelijk  _(14-3 check!)_
+* Hergebruik / zo efficiënt mogelijk  _(14-3 check!)_
+
 * Beginpunt = Bronnen
 * Eindpunt = dataset
 
