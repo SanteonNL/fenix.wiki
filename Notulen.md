@@ -2,11 +2,20 @@
 
 FHIR API (low code FHIR Facade) waarmee je data van een patiënt/cohort kan opvragen (gepseudonimiseerd/geanonimiseerd) en valideren, dit resulteert in bulk export bestand in FHIR format.
 
-**Componenten:**
+**Randvoorwaarden:**
 
 ZKH kant: weinig impact, betekent: 
 - zo min mogelijk specialiseerde expertise nodig in het ZKH (zo min mogelijk SQL/BI capaciteit)
 - geen grote infrastructurele vereisten
+
+Ontwikkelkant:
+- toepassen van SOLID principes voor opzet van applicatie
+- integratie tests vanuit de front-end kunnen uitvoeren door de gebruikers, resultaten van in kunnen zien
+- unit testing standaard meenemen, waar nodig
+- gebruikers-acceptatie test van een nieuwe versie van de applicatie (beta-release)
+- geen .csv's meer
+
+
 
 Wat bieden we aan: 
 Docker/container image beschikbaar stellen, deze wordt in het ZKH gestart.
@@ -14,14 +23,15 @@ Docker/container image beschikbaar stellen, deze wordt in het ZKH gestart.
 **Docker/container image**
 inhoud:
 * Front-end van de applicatie
-* FHIR endpoints (de applicatie biedt een aantal endpoints aan en het ZKH configureert de endpoints die worden gebruikt)
+* FHIR endpoints (de applicatie biedt een aantal endpoints aan en het ZKH configureert de endpoints die worden gebruikt) - Incrementeel data uitvragen.
 * Administratie/configuratie endpoints (Connections & Users)
 * Request - FHIR BULK QUERY vuur je af op de geconfigureerde endpoints (per DSD 1 bulk query) - Distributie hiervan (eerste versie opnemen in FENIX, ervan uitgaande distributie anders moet worden ingericht) dat en wat wordt wel/niet ondersteund? 
 Zelf kunnen beheren of je antwoord gaat geven op een request. Ook mogelijkheid om een request handmatig te kunnen draaien. Melding als een endpoint niet bestaat/beschikbaar. 
 * FHIR BULK QUERY (waar staan deze / versiebeheer?) Elements gebruiken voor dataminimalisatie. 
-* Logging 
+* Logging - inzicht in performance
 * User beheer (autorisatie / authenticatie - wie mag wat doen) Users autoriseren voor specifieke requests. Anonimisatie wel/niet meegeven in security. 
 * Lokaal / TEST / PROD - verschillende inrichtingen van de docker image. 
+* Debug management  (uitwerken in Request pagina)
 * Release management + notes
 eerste idee: docker image versies? gebruiken voor onze releases
 Waarmee je in de applicatie zelf kan aangeven met welke release je wilt gaan werken (nice to have) 
@@ -156,7 +166,7 @@ Grootste tekortkomingen van de huidige DSG, geen doel om alles opnieuw te schrij
 -	weinig object orientated programming flavour (aangepast aan Go); dus schalen en bijhouden van code is moeizaam
 -	missende test suite
 Veel herhaalde code, dus simpele aanpassingen zijn veel knip en plak werk
--	Input/output als gehele file ipv alles op model instance level
+-	Input/output alles op model instance level ipv als gehele file
 -	Teveel dingen in 1 methode
 -	multi functional functions
 -	Uitvraag van datamodel per patient ipv cohort, vb. 19u 1 DSD data ophalen.
