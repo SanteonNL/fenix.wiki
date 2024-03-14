@@ -242,7 +242,7 @@ o	Antwoord op de call vanuit het ziekenhuis
 * Push vs Pull | van Push naar Pull FHIR API _(14-3 check!)_
 * Federatief _(14-3 buiten scope van MVP, evt. binnen scope van Plugin deeltraject, parkeren in afwachting van vantage6)_
 * Durf te kiezen _(14-3 check!)_
-* Nictiz? Hoe omgaan met ZIBS/SIM on FHIR _(14-3 hebben we een eigen SIM package nodig? Nu nog wel, voor in het achterhoofd)
+* Nictiz? Hoe omgaan met ZIBS/SIM on FHIR _(14-3 hebben we een eigen SIM package nodig? Nu nog wel, voor in het achterhoofd)_
 * Common data model vs Kwaliteit _(14-3 we starten nu met ons common data model, wel mogelijkheid om met extra mapping datakwaliteit te verhogen)_
 * Betere uniforme registratie m.b.v. leverancier _(14-3 buiten scope van MVP)_
 * Leverancier = middel _(14-3 FENIX is een tussenoplossing, omdat het middel onvoldoende faciliteert)_
