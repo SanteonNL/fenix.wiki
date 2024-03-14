@@ -147,7 +147,7 @@ Rondvraag: wat gaan we doen/opleveren?
 Discussie of we extensies moeten gaan aanmaken. 
 - Floortje: graag iets willen opleveren waar de hoofd-BI-ers blij van worden, van yes dat we dit willen gaan gebruiken. Schaalbaar ook naar andere ziekenhuizen. Makkelijk in gebruik, bewust documenteren. 
  
-# Brainstormsessie als input voor PvE
+**Brainstormsessie als input voor PvE**
 Grootste tekortkomingen van de huidige DSG, geen doel om alles opnieuw te schrijven.
 -	Geen reviewproces van gebruikers ingebed. 
 -	Copy paste
