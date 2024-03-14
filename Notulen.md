@@ -251,7 +251,10 @@ o	Gebruikersbeheer / Beveiliging
 o	Call afvuren richting ziekenhuis
 o	Antwoord op de call vanuit het ziekenhuis
 
-# 06-02-2024 Requirements vanuit de FHIR Brainstormsessie
+# 2024-02-06 FHIR Brainstormsessie
+
+**Requirements**
+
 * Push vs Pull | van Push naar Pull FHIR API _(14-3 check!)_
 * Federatief _(14-3 buiten scope van MVP, evt. binnen scope van Plugin deeltraject, parkeren in afwachting van vantage6)_
 * Durf te kiezen _(14-3 check!)_
