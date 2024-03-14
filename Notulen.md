@@ -26,34 +26,8 @@ Zelf kunnen beheren of je antwoord gaat geven op een request. Ook mogelijkheid o
 eerste idee: docker image versies? gebruiken voor onze releases
 Waarmee je in de applicatie zelf kan aangeven met welke release je wilt gaan werken (nice to have) 
 
-* Push vs Pull | van Push naar Pull FHIR API
-* Federatief
-* Durf te kiezen
-* Nictiz? Hoe omgaan met ZIBS/SIM à FHIR
-* Common data model vs Kwaliteit
-* Betere uniforme registratie m.b.v. leverancier
-* Leverancier = middel
-* Efficiëntie in oplossing, 1 plek logica
-* Datasetgenerator liefst als module in bron
-* 100% FHIR of het past FHIR of FHIR uitbreiden
-* AI gebruiken voor ongestructuurde data onsluiting of voor afleidingen
-* Minimale inspanning voor (nieuwe) extracties
-* Releases op elkaar afstemmenà van bron
-* Releases op elkaar afstemmenà van extractietool
-* Lokaal ook makkelijk beschikbaar ongeanonimiseerd
-* Changes duidelijk vindbaar
-* Eenduidige standaard
-* Invulling FHIR profiel vrijheid per ziekenhuis
-* Inhoudelijk moeten ook landelijke afspraken worden gemaakt
-* Om gaan met andere databronnen
-* Inkoop vs open source
-* Privacy / Juridische schaalbaar
-* Voldoen aan wetgeving
-* Gebruikersvriendelijk
-* Hergebruik / zo efficiënt mogelijk
-*  
-* Beginpunt = Bronnen
-* Eindpunt = dataset
+
+
 
 
 # 2024-03-07
@@ -264,7 +238,35 @@ o	Gebruikersbeheer / Beveiliging
 o	Call afvuren richting ziekenhuis
 o	Antwoord op de call vanuit het ziekenhuis
 
-
+# 06-02-2024 Requirements vanuit de FHIR Brainstormsessie
+* Push vs Pull | van Push naar Pull FHIR API
+* Federatief
+* Durf te kiezen
+* Nictiz? Hoe omgaan met ZIBS/SIM à FHIR
+* Common data model vs Kwaliteit
+* Betere uniforme registratie m.b.v. leverancier
+* Leverancier = middel
+* Efficiëntie in oplossing, 1 plek logica
+* Datasetgenerator liefst als module in bron
+* 100% FHIR of het past FHIR of FHIR uitbreiden
+* AI gebruiken voor ongestructuurde data onsluiting of voor afleidingen
+* Minimale inspanning voor (nieuwe) extracties
+* Releases op elkaar afstemmenà van bron
+* Releases op elkaar afstemmenà van extractietool
+* Lokaal ook makkelijk beschikbaar ongeanonimiseerd
+* Changes duidelijk vindbaar
+* Eenduidige standaard
+* Invulling FHIR profiel vrijheid per ziekenhuis
+* Inhoudelijk moeten ook landelijke afspraken worden gemaakt
+* Om gaan met andere databronnen
+* Inkoop vs open source
+* Privacy / Juridische schaalbaar
+* Voldoen aan wetgeving
+* Gebruikersvriendelijk
+* Hergebruik / zo efficiënt mogelijk
+*  
+* Beginpunt = Bronnen
+* Eindpunt = dataset
 
 
 
