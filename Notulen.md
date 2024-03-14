@@ -146,7 +146,9 @@ Rondvraag: wat gaan we doen/opleveren?
 - Bram: ik verwacht dat we een soort DSG gaan bouwen die FHIR slikt en FHIR ophoest, meer als API i.p.v. command line application. De huidige DSG is niet echt een command line application. Het wordt een uitdaging om 100% FHIR compatibel te krijgen, 80% is makkelijk waarschijnlijk. Wat verstaan we onder FHIR compatibel? Moeilijk antwoord: kan zijn: FHIR api compatibel, of FHIR modelling. Diverse FHIR implementaties ondersteunen verschillende aspecten in mindere en meerdere waarde. 
 Discussie of we extensies moeten gaan aanmaken. 
 - Floortje: graag iets willen opleveren waar de hoofd-BI-ers blij van worden, van yes dat we dit willen gaan gebruiken. Schaalbaar ook naar andere ziekenhuizen. Makkelijk in gebruik, bewust documenteren. 
- 
+
+
+
 **Brainstormsessie als input voor PvE**
 Grootste tekortkomingen van de huidige DSG, geen doel om alles opnieuw te schrijven.
 -	Geen reviewproces van gebruikers ingebed. 
