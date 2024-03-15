@@ -1,3 +1,8 @@
+# Doel
+Een FHIR API waarmee je data van een patiënt/cohort kan opvragen (gepseudonimiseerd/geanonimiseerd) en valideren, dit resulteert in bulk export bestand in FHIR format.
+
+# Uitgangspunten
+
 1. **Efficiëntie en Schaalbaarheid**: 
 We streven naar een efficiënte en schaalbare open-sourceoplossing die gemakkelijk kan worden geïmplementeerd en onderhouden door te bouwen aan een lichtgewicht applicatie.
 
