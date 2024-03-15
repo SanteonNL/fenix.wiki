@@ -1,4 +1,4 @@
-# Doel
+# Omschrijving
 Een FHIR API waarmee je data van een patiënt/cohort kan opvragen (gepseudonimiseerd/geanonimiseerd) en valideren, dit resulteert in bulk export bestand in FHIR format.
 
 # Uitgangspunten
