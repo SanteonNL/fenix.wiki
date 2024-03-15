@@ -11,7 +11,7 @@ op een eenvoudige wijze in te kunnen richten.
 
 3. **Interoperabiliteit en Standaardisatie**: Streven naar interoperabiliteit en standaardisatie binnen de gezondheidszorgsector door het implementeren van FHIR-standaarden.
 
-4. **Kwaliteit en Betrouwbaarheid**: We ontwikkelen op basis van de SOLID principes en zorgen zo voor een hoge kwaliteit. Dat wordt verder versterkt door middel van grondige testprocedures en continue monitoring.
+4. **Kwaliteit en Betrouwbaarheid**: We ontwikkelen op basis van de SOLID principes en zorgen zo voor een hoge kwaliteit aan code. Dat wordt verder versterkt door middel van grondige testprocedures en continue monitoring.
 
 5. **Innovatie en Toekomstgerichtheid**: We zijn voorbereid op andere landelijke iniatieven om innovaties zoals federatief leren te kunnen onderstuenen. Dit doen we onder andere door een open-sourceomgeving aan te bieden die ruimte geeft voor samenwerking en kennisdeling.
 
