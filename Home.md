@@ -6,7 +6,7 @@ Een FHIR API waarmee je data van een patiënt/cohort kan opvragen (gepseudonimis
 1. **Efficiëntie en Schaalbaarheid**: 
 We streven naar een efficiënte en schaalbare open-sourceoplossing die gemakkelijk kan worden geïmplementeerd en onderhouden door te bouwen aan een lichtgewicht applicatie.
 
-2. **Gebruiksgemakt**: De applicatie maakt gebruik van een grafische interface om configuratie van de applicatie en transformatie vanuit bronsystemen
+2. **Gebruiksgemak**: De applicatie maakt gebruik van een grafische interface om configuratie van de applicatie en transformatie vanuit bronsystemen
 op een eenvoudige wijze in te kunnen richten.
 
 3. **Interoperabiliteit en Standaardisatie**: Streven naar interoperabiliteit en standaardisatie binnen de gezondheidszorgsector door het implementeren van FHIR-standaarden.
