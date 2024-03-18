@@ -1,5 +1,5 @@
 # connection voorbeeld 1
-![](/.attachments/wireframe-connections-1.drawio.svg)
+![](https://github.com/SanteonNL/fenix/blob/main/docs/design/.attachments/wireframe-connections-1.drawio.svg)
 # connection voorbeeld 2
 ![](/.attachments/wireframe-connections-2.drawio.svg)
 # connection voorbeeld 3
