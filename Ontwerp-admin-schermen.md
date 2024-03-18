@@ -1,0 +1,18 @@
+# connection voorbeeld 1
+![](/.attachments/wireframe-connections-1.drawio.svg)
+# connection voorbeeld 2
+![](/.attachments/wireframe-connections-2.drawio.svg)
+# connection voorbeeld 3
+![](/.attachments/wireframe-connections-3.drawio.svg)
+# endpoint voorbeeld 1
+![](/.attachments/wireframe-endpoints-1.drawio.svg)
+# endpoint voorbeeld 2
+![](/.attachments/wireframe-endpoints-2.drawio.svg)
+# endpoint voorbeeld 3
+![](/.attachments/wireframe-endpoints-3.drawio.svg)
+# endpoint voorbeeld 4
+![](/.attachments/wireframe-endpoints-4.drawio.svg)
+# request voorbeeld 1
+![](/.attachments/wireframe-requests.drawio.svg)
+# user voorbeeld 1
+![](/.attachments/wireframe-users.drawio.svg)
