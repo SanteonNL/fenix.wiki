@@ -20,7 +20,7 @@ _Data-output: Zodra er vraag is om data in FHIR-format te versturen naar b.v. on
 
 # Doelstelling
 
-In het FENIX traject (**een Proof of Concept of Minimal Viable Product?**) pakken we bovenstaande 3 onderdelen tezamen (data input, datamodel, data output) en trachten we op basis van een single use case - een IBD informatiebehoefte - een applicatie te ontwikkelen die dit ondersteunt in FHIR format. Deze applicatie kan ingezet binnen in eerste instantie de Santeon huizen voor data-extractie voor secundair gebruik, maar kan ook worden ingezet buiten de muren van de Santeon huizen. 
+In het FENIX traject (**een Proof of Concept of Minimal Viable Product?**) pakken we bovenstaande 3 onderdelen tezamen (data input, datamodel, data output) en trachten we op basis van een use case - een IBD informatiebehoefte - een applicatie te ontwikkelen die deze 3 facetten (input, datamodel, output) ondersteunt in FHIR format. Deze applicatie kan ingezet worden binnen in eerste instantie de Santeon huizen voor data-extractie voor secundair gebruik, maar kan ook worden ingezet buiten de muren van de Santeon huizen. Binnen deze MvP wordt samengewerkt met het Medisch Spectrum Twente, zodat we ook daadwerkelijk data uit de bron kunnen gaan halen van 1 Santeon ziekenhuis. 
 
 # Scope
 
@@ -42,5 +42,5 @@ op een eenvoudige wijze in te kunnen richten.
 
 # Afhankelijkheden
 
-# Te realiseren resultaat
+Welke afhankelijkheden zijn er?
 
