@@ -17,11 +17,10 @@ _Datamodel: Eind 2023 heeft er een eerste FHIR-training plaatsgevonden (brede gr
 
 _Data-output: Zodra er vraag is om data in FHIR-format te versturen naar b.v. onderzoekers of dataverwerkers dan kan dat, na bovenstaande ontwikkelingen, relatief snel. Dit is geen doel op zich, omdat er (op dit moment) nog geen vraag naar is._
 
-In het FENIX traject (een Proof of Concept) pakken we bovenstaande 3 onderdelen tezamen (data input, datamodel, data output) en trachten we op basis van een single use case - een IBD informatiebehoefte - een applicatie te ontwikkelen die dit ondersteunt in FHIR format. 
-
 
 # Doelstelling
 
+In het FENIX traject (een Proof of Concept) pakken we bovenstaande 3 onderdelen tezamen (data input, datamodel, data output) en trachten we op basis van een single use case - een IBD informatiebehoefte - een applicatie te ontwikkelen die dit ondersteunt in FHIR format. Deze applicatie kan ingezet binnen in eerste instantie de Santeon huizen voor data-extractie voor secundair gebruik, maar kan ook worden ingezet buiten de muren van de Santeon huizen. 
 
 # Scope
 
