@@ -24,6 +24,10 @@ In het FENIX traject (**een Proof of Concept of Minimal Viable Product?**) pakke
 
 # Scope
 
+* We richten ons in eerste instantie op een specifieke use-case - IBD.
+* we richten ons in eerste instantie op secundair gebruik van de data. 
+* we.. 
+
 # Uitgangspunten
 
 1. **Efficiëntie en Schaalbaarheid**: 
