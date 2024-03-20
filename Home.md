@@ -1,5 +1,9 @@
-# Wat is fenix?
+# Wat is FENIX?
 Een FHIR API waarmee je data van een patiënt/cohort kan opvragen (gepseudonimiseerd/geanonimiseerd) en valideren, dit resulteert in bulk export bestand in FHIR format.
+
+# Doelstelling
+
+# Scope
 
 # Uitgangspunten
 
@@ -16,3 +20,8 @@ op een eenvoudige wijze in te kunnen richten.
 5. **Innovatie en Toekomstgerichtheid**: We zijn voorbereid op andere landelijke iniatieven om innovaties zoals federatief leren te kunnen onderstuenen. Dit doen we onder andere door een open-sourceomgeving aan te bieden die ruimte geeft voor samenwerking en kennisdeling.
 
 6. **Veiligheid en Compliance**: Het waarborgen van de veiligheid en privacy van gevoelige medische gegevens door naleving van wet- en regelgeving op het gebied van gegevensbescherming en beveiliging.
+
+# Afhankelijkheden
+
+# Te realiseren resultaat
+
