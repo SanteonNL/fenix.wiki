@@ -10,7 +10,7 @@ Transformatie naar een FHIR BULK Request
 
 Distributie hiervan  
 
-# Query repository 
+
 
 # Applicatie 
 
@@ -25,6 +25,9 @@ Conceptmaps
 ## Endpoints 
 
 find & replace 
+# Query repository 
+
+datasource queries nu.
 
 ## Requests 
 
