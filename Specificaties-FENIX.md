@@ -1,6 +1,6 @@
 [plaatje met componenten - overview]
 
-# Modellering
+# Informatiebehoefte - specificaties
 
 Afbakening welke data DSD’s in Art Decor – modellering in Art Decor 
 
