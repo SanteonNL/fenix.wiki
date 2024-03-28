@@ -41,7 +41,7 @@ datasource queries nu.
 
 ## Anonimisatie / Pseudonimisatie 
 
-## Gebruik van de applicatie
+## Gebruik van de output uit de applicatie
 
 Plugin / aanlevering kwaliteitsregistratie / data levering naar HIPS
 
