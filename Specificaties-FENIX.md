@@ -12,7 +12,7 @@ Distributie hiervan
 
 
 
-# Applicatie 
+# Applicatie (FENIX)
 
 ## Instructies – eerste gebruik 
 
@@ -37,10 +37,13 @@ datasource queries nu.
 
 ## Logs (performance) 
 
-## Export 
+## Export (output)
 
+## Anonimisatie / Pseudonimisatie 
 
-# Anonimisatie / Pseudonimisatie 
+## Gebruik van de applicatie
+
+Plugin / aanlevering kwaliteitsregistratie / data levering naar HIPS
 
 # Release management 
 
