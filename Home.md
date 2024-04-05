@@ -1,5 +1,5 @@
 # Wat is FENIX?
-FENIX (FHIR Enabled Node Information Xchange - **klopt dit?**) is een 'low code' FHIR API waarmee je data van een patiënt/cohort kan opvragen (gepseudonimiseerd/geanonimiseerd) en valideren, dit resulteert in bulk export bestand in FHIR format.
+FENIX (FHIR Enabled Node for Information eXchange) is een 'low code' FHIR API waarmee je data van een patiënt/cohort kan opvragen (gepseudonimiseerd/geanonimiseerd) en valideren, dit resulteert in bulk export bestand in FHIR format.
 
 [FHIR R4](https://hl7.org/fhir/R4/)
 
