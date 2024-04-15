@@ -1,4 +1,4 @@
-[plaatje met componenten - overview]
+
 ![image](https://github.com/SanteonNL/fenix/assets/163402334/643c3f2b-0d5a-4b48-8837-ba02d83e5e99)
 
 
