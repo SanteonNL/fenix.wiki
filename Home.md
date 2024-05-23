@@ -48,10 +48,12 @@ op een eenvoudige wijze in te kunnen richten.
 
 Welke afhankelijkheden zijn er?
 
-# Stakeholders 
+# Rollen en Verantwoordelijkheden 
 
 Tommy Hetterscheid (data-engineer) 
 Thom Scheeve (data-engineer)
 PLUGIN 
 ...
+
+
 
