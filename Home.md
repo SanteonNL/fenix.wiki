@@ -24,6 +24,16 @@ In het FENIX traject (**een Proof of Concept of Minimal Viable Product?**) pakke
 
 # Scope
 
+MVP1
+- Patient, Condition en Observation
+- Interfaces: fhir request, fhir export output en etl1 output 
+- SIM to FHIR tbv genereren van voorbeeldata (Stefan)
+
+MVP2
+- interacties bijv export flow:
+
+
+
 * We richten ons in eerste instantie op een specifieke use-case - IBD.
 * we richten ons in eerste instantie op secundair gebruik van de data. 
 * we.. 
